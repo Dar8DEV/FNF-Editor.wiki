@@ -1,0 +1,8 @@
+# Welcome to the FNF-Editor wiki!
+
+### USE THIS FILE IN CASE YOU WATCHED THE YT TURORIALS OF FNF EDITOR.
+
+
+
+
+
